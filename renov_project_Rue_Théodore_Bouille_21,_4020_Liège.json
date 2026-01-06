@@ -1,0 +1,274 @@
+{
+  "settings": {
+    "address": "Rue Théodore Bouille 21, 4020 Liège",
+    "ownerName": "Projet Demo",
+    "pebInitial": {
+      "score": 449,
+      "label": "F"
+    },
+    "pebTarget": {
+      "score": 85,
+      "label": "A"
+    },
+    "metrics": [
+      {
+        "label": "Volume protégé",
+        "value": "720",
+        "unit": "m³"
+      },
+      {
+        "label": "Surface de déperdition",
+        "value": "363",
+        "unit": "m²"
+      },
+      {
+        "label": "Surface de plancher",
+        "value": "224",
+        "unit": "m²"
+      },
+      {
+        "label": "Compacité",
+        "value": "1.98",
+        "unit": ""
+      }
+    ]
+  },
+  "phases": [
+    {
+      "id": 1,
+      "name": "Bouquet 1: Toiture & Menuiseries",
+      "label": "D",
+      "description": "Isolation toiture (versants + plate) et remplacement châssis.",
+      "status": "completed",
+      "estimatedCost": 55779,
+      "energyGain": 34,
+      "tasks": [
+        "Isolation toiture versants (Laine minérale 22cm)",
+        "Isolation toiture plate (PUR 14cm)",
+        "Remplacement menuiseries (Schüco Living 82)",
+        "Étanchéité à l'air",
+        "Test Radon"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bouquet 2: Systèmes",
+      "label": "D",
+      "description": "Chauffage, ECS et Ventilation.",
+      "status": "in_progress",
+      "estimatedCost": 20110,
+      "energyGain": 10,
+      "tasks": [
+        "Chaudière Gaz Condensation (Vaillant ecoTEC Plus)",
+        "Boiler thermodynamique",
+        "Ventilation Simple Flux (Renson)",
+        "Vannes thermostatiques"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Bouquet 3: Façades & Caves",
+      "label": "B",
+      "description": "Isolation murs extérieurs et planchers bas.",
+      "status": "in_progress",
+      "estimatedCost": 31884,
+      "energyGain": 31,
+      "tasks": [
+        "Isolation façade avant (intérieur 10cm PUR)",
+        "Isolation façade arrière (extérieur 14cm EPS)",
+        "Isolation planchers sur cave/sol"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Bouquet 4: Photovoltaïque",
+      "label": "A",
+      "description": "Production d'énergie renouvelable.",
+      "status": "planned",
+      "estimatedCost": 6000,
+      "energyGain": 5,
+      "tasks": [
+        "Installation panneaux PV (5 kWc)"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "466/2025",
+      "supplier": "UDM CHASSIS ET ISOLATION SRL",
+      "description": "Remplacement complet châssis (Schüco Living 82) + Porte entrée/garage",
+      "amountHT": 20000,
+      "amountTVAC": 21200,
+      "status": "Approved",
+      "date": "2025-11-18",
+      "items": [
+        {
+          "description": "Châssis PVC Schüco Living 82 AS (Anthracite/Blanc)",
+          "quantity": 46.5,
+          "unit": "m²",
+          "unitPrice": 380,
+          "totalHT": 17670
+        },
+        {
+          "description": "Porte de garage sectionnelle motorisée",
+          "quantity": 1,
+          "unit": "pce",
+          "unitPrice": 2330,
+          "totalHT": 2330
+        }
+      ]
+    },
+    {
+      "id": "2025026",
+      "supplier": "Stunzi Construction",
+      "description": "Rénovation globale: Chaudière Vaillant, Sanitaire, Élec, Isolation Façade Arrière (106m² graphite 14cm) - Sans PV",
+      "amountHT": 50753,
+      "amountTVAC": 53798.18,
+      "status": "Approved",
+      "date": "2025-11-10",
+      "items": [
+        {
+          "description": "Isolation Façade Arrière (EPS Graphite 14cm + Crépis)",
+          "quantity": 106,
+          "unit": "m²",
+          "unitPrice": 185,
+          "totalHT": 19610
+        },
+        {
+          "description": "Chaudière Vaillant ecoTEC Plus + Installation",
+          "quantity": 1,
+          "unit": "ens",
+          "unitPrice": 4500,
+          "totalHT": 4500
+        },
+        {
+          "description": "Boiler Thermodynamique 250L",
+          "quantity": 1,
+          "unit": "pce",
+          "unitPrice": 2800,
+          "totalHT": 2800
+        },
+        {
+          "description": "VMC Simple Flux Renson + Gaines",
+          "quantity": 1,
+          "unit": "ens",
+          "unitPrice": 3200,
+          "totalHT": 3200
+        },
+        {
+          "description": "Rénovation Sanitaire & Électricité (Forfait)",
+          "quantity": 1,
+          "unit": "ens",
+          "unitPrice": 20643,
+          "totalHT": 20643
+        }
+      ]
+    },
+    {
+      "id": "20250015",
+      "supplier": "Flex Company",
+      "description": "Isolation sous combles & versants (Fibres de bois 180mm)",
+      "amountHT": 7737.07,
+      "amountTVAC": 8201.29,
+      "status": "Approved",
+      "date": "2025-11-05",
+      "items": [
+        {
+          "description": "Isolation versants (Fibre de bois 180mm)",
+          "quantity": 46.5,
+          "unit": "m²",
+          "unitPrice": 95,
+          "totalHT": 4417.5
+        },
+        {
+          "description": "Isolation plafond comble",
+          "quantity": 34.5,
+          "unit": "m²",
+          "unitPrice": 85,
+          "totalHT": 2932.5
+        },
+        {
+          "description": "Accessoires & Finitions",
+          "quantity": 1,
+          "unit": "ens",
+          "unitPrice": 387.07,
+          "totalHT": 387.07
+        }
+      ]
+    },
+    {
+      "id": "20250017",
+      "supplier": "Flex Company",
+      "description": "Isolation toiture plate (PIR 120mm + EPDM)",
+      "amountHT": 9379.15,
+      "amountTVAC": 9941.9,
+      "status": "Approved",
+      "date": "2025-11-09",
+      "items": [
+        {
+          "description": "Isolation Plateforme (PIR 120mm)",
+          "quantity": 41,
+          "unit": "m²",
+          "unitPrice": 110,
+          "totalHT": 4510
+        },
+        {
+          "description": "Étanchéité EPDM + Relevés",
+          "quantity": 41,
+          "unit": "m²",
+          "unitPrice": 95,
+          "totalHT": 3895
+        },
+        {
+          "description": "Zinguerie & Rives",
+          "quantity": 1,
+          "unit": "ens",
+          "unitPrice": 974.15,
+          "totalHT": 974.15
+        }
+      ]
+    }
+  ],
+  "contractors": [
+    {
+      "id": "arch-1",
+      "name": "REGRAG OUSAMA",
+      "trade": "Architecte",
+      "contactName": "Ousama Regrag",
+      "phone": "-",
+      "email": "oureg_ba97@hotmail.es",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Ousama"
+    },
+    {
+      "id": "stunzi",
+      "name": "Stunzi Construction",
+      "trade": "Gros-œuvre & Systèmes",
+      "contactName": "Jonathan Stunzi",
+      "phone": "0465 10 63 55",
+      "email": "stunziconstruction@gmail.com",
+      "status": "active",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Jonathan"
+    },
+    {
+      "id": "udm",
+      "name": "UDM Châssis",
+      "trade": "Menuiseries Ext.",
+      "contactName": "Vanessa Milouch",
+      "phone": "0496 20 02 12",
+      "email": "udmchassis@gmail.com",
+      "status": "scheduled",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Vanessa"
+    },
+    {
+      "id": "flex",
+      "name": "FLEX COMPANY",
+      "trade": "Toitures & Isol.",
+      "contactName": "Hakima Abdel",
+      "phone": "0470 18 66 39",
+      "email": "hakima.flexcompany@gmail.com",
+      "status": "finished",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Hakima"
+    }
+  ]
+}
